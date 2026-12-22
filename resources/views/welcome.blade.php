@@ -5,8 +5,17 @@
         <link rel="stylesheet" href="css/mycss.css"/>
     <body>
         <style>
+            body{
+                background-color: lightpink;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                min-height: 0vh;
+                margin: 0;
+            }
             h1{
-                color: violet;
+                color: purple;
             }
         </style>
         <form action="#" method="get">
